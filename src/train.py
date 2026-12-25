@@ -77,7 +77,7 @@ def main():
     ax.plot(share[60:] * 100, acc[60:] * 100, color="#257de0", lw=2)
     x, y = 100 * auto.mean(), 100 * right[auto].mean()
     ax.plot(x, y, "o", ms=9, color="#257de0", mec="white", mew=2)
-    ax.annotate(f"Chosen setting:\n{x:.0f}% automatic, {y:.1f}% right", (x, y), (x - 38, y - 5), color="#191919",
+    ax.annotate(f"Chosen setting:\n{x:.0f}% automatic, {y:.1f}% right", (x, y), (x - 45, y - 2.2), color="#191919",
                 arrowprops={"arrowstyle": "-", "color": "#999999"})
     ax.set(xlabel="% of messages sorted automatically (most confident first)", ylabel="% sorted correctly", xlim=(0, 101))
     ax.set_title("The more you automate, the more mistakes you accept", loc="left", fontweight="bold")
