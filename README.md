@@ -52,7 +52,7 @@ It runs on a laptop with no paid API and no message leaving the machine.
 - **Some of those topics overlap.** "Verify my identity" and "why verify identity" are the most confused pair ([list](results/most_confused_topics.csv)).
 - **English banking questions only.** A Hinglish message ("mera card kho gaya hai") got the wrong topic, but with low confidence, so it went to a person.
 - **A real business needs its own examples.** The topics and the hand-over point would have to be set again on its own messages.
-- It hasn't been compared with a large language model.
+- **A small free LLM didn't beat it.** In [a separate test](https://github.com/Chaitanya040702/llm-vs-classic-ml-triage) on 770 of these messages, this model got 93.0% right and the LLM's best was 87.5%. That sample was slightly easier than the full test, where this model gets 91.2%. A bigger LLM might do better.
 
 ## Tests
 
